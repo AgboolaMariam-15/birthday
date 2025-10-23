@@ -1,0 +1,55 @@
+body {
+  background-color: lightblue;
+  font-family: 'Courier New', Courier, monospace;
+  text-align: center;
+  margin: 0;
+  padding: 0;
+}
+
+section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+}
+
+.cake-image {
+  width: 300px;
+  height: 300px;
+  border-radius: 200px;
+  margin-bottom: 40px;
+}
+
+h1 {
+  color: blue;
+  font-size: 40px;
+  margin: 20px 0;
+}
+
+.hover-box {
+  background-color: skyblue;
+  font-size: 20px;
+  color: black;
+  cursor: pointer;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 12px;
+  margin-top: 20px;
+  animation: bounce 2s infinite;
+  transition: all 0.3s ease;
+}
+
+.hover-box:hover {
+  background-color: rgb(8, 8, 243);
+  color: white;
+}
+
+@keyframes bounce {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-15px);
+  }
+}
